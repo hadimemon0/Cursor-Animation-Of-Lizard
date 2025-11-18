@@ -1,0 +1,26 @@
+/* Ensure the page and canvas fill the viewport with no default margins */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: black;
+}
+
+/* Canvas should always cover the viewport */
+canvas {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    z-index: 0;
+}
+
+/* If you add UI buttons later, put them above the canvas */
+#yes-button, #no-button {
+    position: fixed;
+    z-index: 10;
+}
